@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:57:17.789171+09:00",
+  "updated_at": "2026-12-04T08:57:23.671304+09:00",
   "weeks": [
     {
       "week_range": "4/1(水) — 4/5(日)",
@@ -18800,7 +18800,7 @@
               "name": "欧)小売売上高 [前月比/前年比]",
               "importance": 2,
               "rank": "",
-              "forecast": "+0.4%",
+              "forecast": "+0.3%",
               "prev": "-0.7%"
             },
             {
@@ -18810,14 +18810,14 @@
               "name": "加)失業率 →過去発表時[カナダ円]",
               "importance": 2,
               "rank": "",
-              "forecast": "6.6%",
+              "forecast": "6.7%",
               "prev": "6.7%"
             },
             {
               "time": "22:30",
               "country": "",
               "flag": "🌐",
-              "name": "+2.00万人",
+              "name": "+1.80万人",
               "importance": 1,
               "rank": "",
               "forecast": "-",
@@ -18854,6 +18854,16 @@
               "prev": "-"
             },
             {
+              "time": "23:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "独)ナーゲル独連銀総裁の発言",
+              "importance": 1,
+              "rank": "",
+              "forecast": "要人発言",
+              "prev": "-"
+            },
+            {
               "time": "24:00",
               "country": "加",
               "flag": "🇨🇦",
@@ -18862,16 +18872,6 @@
               "rank": "",
               "forecast": "-",
               "prev": "58.3"
-            },
-            {
-              "time": "24:30",
-              "country": "",
-              "flag": "🌐",
-              "name": "独)ナーゲル独連銀総裁の発言",
-              "importance": 1,
-              "rank": "",
-              "forecast": "要人発言",
-              "prev": "-"
             }
           ]
         }
