@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:34:12.082035+09:00",
+  "updated_at": "2026-12-21T09:04:34.106218+09:00",
   "weeks": [
     {
       "week_range": "4/1(水) — 4/5(日)",
@@ -20293,27 +20293,312 @@
         {
           "date": "12月21日(月)",
           "minkabu": [],
-          "kissfx": []
+          "kissfx": [
+            {
+              "time": "09:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "豪)民間部門信用 [前月比/前年比]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "+0.4%",
+              "prev": "+0.4%"
+            },
+            {
+              "time": "20:00",
+              "country": "英",
+              "flag": "🇬🇧",
+              "name": "英)CBI流通取引調査",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "+9"
+            },
+            {
+              "time": "22:30",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)シカゴ連銀全米活動指数",
+              "importance": 1,
+              "rank": "",
+              "forecast": "±0.00",
+              "prev": "-0.06"
+            },
+            {
+              "time": "22:30",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)注目度の高い経済指標の発表はない",
+              "importance": 2,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            }
+          ]
         },
         {
           "date": "12月22日(火)",
           "minkabu": [],
-          "kissfx": []
+          "kissfx": [
+            {
+              "time": "09:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "豪)RBA議事録公表(12月7日・8日開催分) →過去発表時[豪ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "16:00",
+              "country": "英",
+              "flag": "🇬🇧",
+              "name": "英)第3四半期GDP【改定値】 [前期比/前年比]→過去発表時[ポンドドル][ポンド円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "+0.7%",
+              "prev": "+0.7%"
+            },
+            {
+              "time": "24:00",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)消費者信頼感指数→過去発表時[ユーロドル][ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "101.5",
+              "prev": "103.3"
+            },
+            {
+              "time": "27:00",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)20年債入札 →過去発表時[ユーロドル][ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "130億ドル",
+              "prev": "-"
+            }
+          ]
         },
         {
           "date": "12月23日(水)",
           "minkabu": [],
-          "kissfx": []
+          "kissfx": [
+            {
+              "time": "08:50",
+              "country": "日",
+              "flag": "🇯🇵",
+              "name": "日)BOJ議事要旨公表(10月29日・30日開催分)→過去発表時[ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "15:00",
+              "country": "日",
+              "flag": "🇯🇵",
+              "name": "日)工作機械受注",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "+46.2%"
+            },
+            {
+              "time": "16:00",
+              "country": "",
+              "flag": "🌐",
+              "name": "独)輸入物価指数 [前月比/前年比]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "-",
+              "prev": "+1.8%"
+            },
+            {
+              "time": "21:00",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)MBA住宅ローン申請指数",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-0.9%"
+            },
+            {
+              "time": "22:30",
+              "country": "加",
+              "flag": "🇨🇦",
+              "name": "加)GDP[前月比/前年比] →過去発表時[カナダ円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "+0.2%",
+              "prev": "-0.3%"
+            },
+            {
+              "time": "22:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "+0.3%",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "22:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "+3.7%",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "22:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "+0.2%",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "22:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "+4.0%",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "22:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "+1.9%",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "22:30",
+              "country": "",
+              "flag": "🌐",
+              "name": "+2.5%",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            },
+            {
+              "time": "24:00",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)新築住宅販売件数 →過去発表時[ユーロドル][ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "65.0万件",
+              "prev": "70.1万件"
+            },
+            {
+              "time": "24:30",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)週間原油在庫 →過去発表時[ユーロドル][ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-207.4万"
+            }
+          ]
         },
         {
           "date": "12月24日(木)",
           "minkabu": [],
-          "kissfx": []
+          "kissfx": [
+            {
+              "time": "",
+              "country": "日",
+              "flag": "🇯🇵",
+              "name": "日)植田日銀総裁の発言→過去発表時[ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "要人発言",
+              "prev": "-"
+            },
+            {
+              "time": "14:00",
+              "country": "日",
+              "flag": "🇯🇵",
+              "name": "日)景気先行CI指数【改定値】",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "117.3"
+            },
+            {
+              "time": "22:30",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)新規失業保険申請件数 →過去発表時[ユーロドル][ドル円]",
+              "importance": 2,
+              "rank": "",
+              "forecast": "19.0万件",
+              "prev": "18.1万件"
+            },
+            {
+              "time": "24:30",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)週間天然ガス貯蔵量",
+              "importance": 1,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-55"
+            }
+          ]
         },
         {
           "date": "12月25日(金)",
           "minkabu": [],
-          "kissfx": []
+          "kissfx": [
+            {
+              "time": "08:30",
+              "country": "日",
+              "flag": "🇯🇵",
+              "name": "日)東京都区部消費者物価指数",
+              "importance": 2,
+              "rank": "",
+              "forecast": "+3.2%",
+              "prev": "+2.8%"
+            },
+            {
+              "time": "14:00",
+              "country": "日",
+              "flag": "🇯🇵",
+              "name": "日)住宅着工戸数",
+              "importance": 1,
+              "rank": "",
+              "forecast": "+0.4%",
+              "prev": "-10.0%"
+            },
+            {
+              "time": "14:00",
+              "country": "米",
+              "flag": "🇺🇸",
+              "name": "米)注目度の高い経済指標の発表はない",
+              "importance": 2,
+              "rank": "",
+              "forecast": "-",
+              "prev": "-"
+            }
+          ]
         }
       ]
     }
